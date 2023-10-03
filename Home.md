@@ -1,5 +1,5 @@
 # Projeto Info 2B
-O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
+O Projeto é a criação de um sistema de gerenciamento de chaves de departamentos da disciplina de Análise e Projeto de Sistemas.
 
 # Equipe
 | Nome  | Responsabilidade | E-mail |GitHub |

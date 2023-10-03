@@ -4,3 +4,4 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 ## Visão dos Casos de Uso
+![controle chave drawio](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/644b4ae1-2593-4789-b853-be6ec67f8527)

@@ -7,4 +7,5 @@ A direção busca uma solução em software para substituir a forma manual de id
 O software a ser implementado, deve permitir  identificar o servidor ou aluno do posse da chave, mostrando também a data e a hora que foi devolvida ou entregue.
 # Visão dos Casos de Uso
 
-![diagrama caso de uso drawio](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/8a1bdc2e-63a5-430f-982d-bd0961327043)
+
+![diagrama caso de uso drawio](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/001b636e-c10e-45a8-bdcc-8b50fcdb8935)

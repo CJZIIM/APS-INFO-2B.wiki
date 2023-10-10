@@ -20,3 +20,5 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |o que afeta|a diretoria, professores, alunos e os servidores em geral| 0  |
 |cujo impacto é  |não saber onde as chaves estão e, consequentemente, atrapalhar as aulas| 0  |
 | e uma boa solução seria | Ter um software que organize o uso das chaves.|0  |
+
+##Instrução de posição do produto

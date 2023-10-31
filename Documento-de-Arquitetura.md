@@ -10,7 +10,7 @@ O software a ser implementado, deve permitir  identificar o servidor ou aluno do
 
 
 ![diagrama caso de uso drawio](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/001b636e-c10e-45a8-bdcc-8b50fcdb8935)
-## Atores dos Casos de Uso
+## 2.1 Atores dos Casos de Uso
 | Ator | Descrição| 
 | ------------- | ------------- |
 |Ator Diretor | O adm irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos| 
@@ -18,6 +18,15 @@ O software a ser implementado, deve permitir  identificar o servidor ou aluno do
 | Responsável | O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída|
 |Professor  | O professor pode consultar dados dos alunos e gerar notificação|
 |Secretário  | O secretário pode registrar nota e consultar dados dos aluno|
+## 2.2 Descrição de Casos de uso
+| Caso de uso | Descrição| 
+| ------------- | ------------- |
+|UC01 - Manter alunos | OUC01 - Manter alunos| 
+|UC02 - Registrar advertência |Registrar uma nova advertência para um aluno.| 
+|UC03 - Registrar suspensões | Registrar uma nova suspensão para um aluno.|
+|UC04 - Registrar notificação  | Registrar notificação para aluno.|
+|UC05 - Manter Responsáveis| Criar, alterar ou deletar um responsável de um aluno secretário pode registrar nota e consultar dados dos aluno|
+
 
 # 3. Visão Lógica
 ## 3.1 Classe

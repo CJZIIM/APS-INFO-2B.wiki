@@ -6,6 +6,7 @@ A direção busca uma solução em software para substituir a forma manual de id
 
 O software a ser implementado, deve permitir  identificar o servidor ou aluno do posse da chave, mostrando também a data e a hora que foi devolvida ou entregue.
 # 2. Visão dos Casos de Uso
+## Atores de Caso de Uso
 
 
 

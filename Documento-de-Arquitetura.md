@@ -9,3 +9,7 @@ O software a ser implementado, deve permitir  identificar o servidor ou aluno do
 
 
 ![diagrama caso de uso drawio](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/001b636e-c10e-45a8-bdcc-8b50fcdb8935)
+# 3. Visão Lógica
+## 3.1 Classe
+![Diagrama sem nome drawio](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/42b7d730-d1b2-4fde-bbf0-dbed5446685f)
+

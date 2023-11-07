@@ -1,6 +1,6 @@
 # 1.0 Introdução
 ## 1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
+Este documento tem como objetivo eliminar o problema do gerenciamento das entregas e do uso das chaves no IFPI Campus Angical.
 ## 1.2 Escopo
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
 

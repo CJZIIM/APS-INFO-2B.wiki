@@ -4,7 +4,7 @@ Este software possui como finalidade obter o controle do uso das chaves em uma e
 ## 1.2 Escopo
 A direção busca uma solução em software para substituir a forma manual de identificação da entrega e posse das chaves aos seus servidores e alunos.
 
-O software a ser implementado, deve permitir  identificar o servidor ou aluno do posse da chave, mostrando também a data e a hora que foi devolvida ou entregue.
+O software a ser implementado, deve permitir  identificar o servidor ou aluno do posse da chave, autorizar o uso da chave, cadastrar os dados de quem pegou a chave, mostrando também a data e a hora que foi devolvida ou entregue.
 # 2. Visão dos Casos de Uso
 
 
@@ -30,5 +30,5 @@ O software a ser implementado, deve permitir  identificar o servidor ou aluno do
 
 # 3. Visão Lógica
 ## 3.1 Classe
-![Diagrama sem nome drawio (1)](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/26c7f822-5884-408e-8c19-1d600a5c9c71)
 
+![Diagrama sem nome drawio](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/d8322c82-706b-483e-9b04-e927e1b287e4)

@@ -31,4 +31,4 @@ O software a ser implementado, deve permitir  identificar o servidor ou aluno do
 # 3. Visão Lógica
 ## 3.1 Classe
 
-![Diagrama sem nome drawio](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/d8322c82-706b-483e-9b04-e927e1b287e4)
+![Diagrama sem nome drawio](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/0b1b6bbe-6c09-4962-82df-4f7c64b6a58a)

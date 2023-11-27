@@ -13,11 +13,10 @@ O software a ser implementado, deve permitir  identificar o servidor ou aluno do
 ## 2.1 Atores dos Casos de Uso
 | Ator | Descrição| 
 | ------------- | ------------- |
-|Ator Cordenador | O cordenador irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos| 
-|Aluno |O aluno irá registrar quando pegar e fizer a devolução de chave e poderá consultar seus dados| 
-| Responsável | O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída|
-|Professor  | O professor pode consultar dados dos alunos e gerar notificação|
-|Secretário  | O secretário pode registrar nota e consultar dados dos aluno|
+|Ator Cordenador | O cordenador irá autorizar o uso da chave, tranferir cadastrar novas chaves e poderá consultar os dados dos usuários.| 
+|Ator Aluno | O aluno irá registrar quando pegar, tranferir e fizer a devolução da chave e poderá consultar seus dados| 
+| Ator Professor | O professor irá autorizar o uso da chave, tranferir cadastrar novas chaves e poderá consultar a posse da chave e registrar quando pegar e devolver a chave.|
+|Vigilante  | O Vigilante irá listar devolução pendente, cadastrar entrega e devolução da chave.|
 ## 2.2 Descrição de Casos de uso
 | Caso de uso | Descrição| 
 | ------------- | ------------- |

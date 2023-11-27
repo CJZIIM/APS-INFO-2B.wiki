@@ -2,11 +2,11 @@
 ## 1.1 Propósito
 Este documento tem como objetivo eliminar o problema do gerenciamento das entregas e do uso das chaves no IFPI Campus Angical.
 ## 1.2 Escopo
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega de chaves dos departamentos do IFPI Campus Angical.
 
-A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
+O projeto busca resolver tal necessidade com uma solução em software para substituir um sistema manual e de pouca garantia previamente implementado, sendo que, deve possuir como características fundamentais a confiabilidade e a praticidade.
 
-O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
+O software, a ser implementado, deve registrar dados sobre a posse da chave de determinado departamento.
 ## 1.3 Visão Geral
 Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 # 2 Posição 

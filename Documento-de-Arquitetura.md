@@ -13,18 +13,19 @@ O software a ser implementado, deve permitir  identificar o servidor ou aluno do
 ## 2.1 Atores dos Casos de Uso
 | Ator | Descrição| 
 | ------------- | ------------- |
-|Coordenador | O cordenador irá autorizar o uso da chave, tranferir cadastrar novas chaves e poderá consultar os dados dos usuários.| 
-|Aluno | O aluno irá registrar quando pegar, tranferir e fizer a devolução da chave e poderá consultar seus dados| 
-|Professor | O professor irá autorizar o uso da chave, tranferir cadastrar novas chaves e poderá consultar a posse da chave e registrar quando pegar e devolver a chave.|
+|Coordenador | O coordenador irá autorizar o uso da chave, transferir, cadastrar novas chaves, remover chave e poderá consultar os dados dos usuários.| 
+|Aluno | O aluno irá registrar quando pegar, transferir e fizer a devolução da chave e poderá consultar seus dados| 
+|Professor | O professor irá autorizar o uso da chave, transferir cadastrar novas chaves e poderá consultar a posse da chave e registrar quando pegar e devolver a chave.|
 |Vigilante  | O Vigilante irá listar devolução pendente, cadastrar entrega e devolução da chave.|
 ## 2.2 Descrição de Casos de uso
 | Caso de uso | Descrição| 
 | ------------- | ------------- |
-|UC01 - Manter alunos | OUC01 - Manter alunos| 
-|UC02 - Registrar advertência |Registrar uma nova advertência para um aluno.| 
-|UC03 - Registrar suspensões | Registrar uma nova suspensão para um aluno.|
-|UC04 - Registrar notificação  | Registrar notificação para aluno.|
-|UC05 - Manter Responsáveis| Criar, alterar ou deletar um responsável de um aluno secretário pode registrar nota e consultar dados dos aluno|
+|UC01 - Transferir chave | Transferir a posse da chave para outro usuário
+|UC02 - Pesquisar posse da chave |Pesquisar o usuário em que a chave de certo departamento está em posse.| 
+|UC03 - Cadastrar entrega da chave |Cadastrar a posse da chave para um determinado usuário.| 
+|UC03 - Devolver chave | Cadastrar devolução de uma chave.|
+|UC04 - Manter chave  | Cadastrar novas chaves, remover chaves e editar dados sobre a chave.|
+
 
 
 # 3. Visão Lógica

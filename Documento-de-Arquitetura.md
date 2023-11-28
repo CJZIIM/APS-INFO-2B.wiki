@@ -43,11 +43,11 @@ Classe: Posse
 
 Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
-Criar um objeto usuário com os dados recebidos.
-Criar um objeto chave com os dados recebidos.
-Verificar se o usuário e chave existem.
-Verificar se a chave está disponível para uma nova posse.
-Verificar se o usuário tem autorização para receber a posse da chave.
+* Criar um objeto usuário com os dados recebidos.
+* Criar um objeto chave com os dados recebidos.
+* Verificar se o usuário e chave existem.
+* Verificar se a chave está disponível para uma nova posse.
+* Verificar se o usuário tem autorização para receber a posse da chave.
 
 Responsabilidade: emAberto - Listar as chaves não devolvidas.
 

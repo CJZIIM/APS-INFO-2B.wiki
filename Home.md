@@ -6,4 +6,4 @@ O Projeto é a criação de um sistema de gerenciamento de chaves de departament
 | ------------- | ------------- | ------------- |------------- |
 | Clidenor Junior  | Tela Home/ Backlog do Produto  | caang.2022119isinf07@aluno.ifpi.edu.br  |Clidenor Junior |
 | João Miguel  | Iniciar Diagrama de caso de uso | caang.2022119isinf22@aluno.ifpi.edu.br  | João Miguel |
- |
+ 

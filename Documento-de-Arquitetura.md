@@ -38,6 +38,40 @@ O software a ser implementado, deve permitir  identificar o servidor ou aluno do
 ### 3.2.1 Cartão CRC
 ![classe](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/80415464-0e6b-4e90-ae44-11ad0e751526)
 
+## 3.2.2 Lógica das Responsabilidades
+Classe: Posse
+
+Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+
+Criar um objeto usuário com os dados recebidos.
+Criar um objeto chave com os dados recebidos.
+Verificar se o usuário e chave existem.
+Verificar se a chave está disponível para uma nova posse.
+Verificar se o usuário tem autorização para receber a posse da chave.
+
+Responsabilidade: emAberto - Listar as chaves não devolvidas.
+
+* Verificar chaves com data de devolução pendente.
+* Verificar usuário que está com a posse da chave
+
+Responsabilidade: retirar()
+
+Responsabilidade: Transferir - Transferir a posse de uma chave de um usuário para outro.
+
+* Verificar se o usuário está cadastrado.
+* Verificar se o usuário tem autorização.
+* Verificar qual usuário está com a posse atual.
+* Retirar a posse do usuario que esta com a posse.
+* Cadastrar a posse para o novo usuário. 
+
+Responsabilidade: pesquisar(chave) - Pesquisar com qual usuário a chave se encontra.
+
+* Verificar se a chave está cadastrada.
+* Verificar se a posse está em aberto.
+
+
+
+
 
 
 

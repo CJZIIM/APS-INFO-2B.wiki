@@ -41,4 +41,4 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 3.1 Resumo da parte interessada
 | Nome| Descrição| Responsabilidade |
 | ------------- | ------------- | ------------- |
-
+|Equipe de desenvolvimento| Estudantes do Ifpi Campus Angical| Desenvolver e Implementar o software.| 0  |

@@ -49,3 +49,4 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | Necessidade| Prioridade| Interesses | Solução atual | Solução proposta |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |Organizar o controle das chaves| Alta| Manter o controle de uso das chaves.| Utilizando o software de controle das chaves| Exercer uma gerência mais eficiente no uso das chaves. |0  |
+|Notificar o coordenador quando uma pessoa notificar a autorização do uso da chave| Alta| Manter o controle de uso das chaves.| Utilizando o software de controle das chaves| Exercer uma gerência mais eficiente no uso das chaves. |0  |

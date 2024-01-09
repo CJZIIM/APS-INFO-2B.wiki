@@ -42,3 +42,5 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | Nome| Descrição| Responsabilidade |
 | ------------- | ------------- | ------------- |
 |Equipe de desenvolvimento| Estudantes do Ifpi Campus Angical| Desenvolver e Implementar o software.| 0  |
+|Equipe de Gestão de Projeto| Estudantes do Ifpi Campus Angical| Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.| 0  |
+|Cliente| Ifpi Campus Angical| Gerir o controle das chaves.| 0  |

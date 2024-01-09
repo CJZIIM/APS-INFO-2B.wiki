@@ -36,3 +36,11 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | que| Mantém o controle de uso das chaves do IFPI CAMPUS ANGICAL de forma organizada e controlada.|0  |
 | diferente do| método tradicional de uso das chaves, onde não há organização nenhuma.|0  |
 | nosso produto| é uma ótima saída para poder ter organização no uso das chaves.|0  |
+
+#3 Descrições da parte interessada e do usuário
+##3.1 Resumo da parte interessada
+| Nome | Descrição| Responsabilidade| 
+| ------------- | ------------- |
+|Equipe de desenvolvimento| Estudantes do 2 ano infoB| Desenvolver e Implementar o software.| 0  |
+|Equipe de Gestão de Projeto| Estudantes do 2 ano infoB| Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|0 |
+|Cliente| Instituto Federal do Piauí- Ifpi Campus Angical| Fornecer organização das chaves.|0 |

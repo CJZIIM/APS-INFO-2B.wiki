@@ -27,3 +27,12 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |O que afeta| A diretoria, professores, alunos e os servidores em geral| 0  |
 |Cujo impacto é  |Não saber onde as chaves estão e, consequentemente, atrapalhar as aulas| 0  |
 | Uma boa solução seria | Ter um software que organize o uso das chaves.|0  |
+
+## 2.3 Instrução de posição do produto
+| Para  | A direção do IFPI Campus Angical| 
+| ------------- | ------------- |
+|Que| Necessitam de um sistema para ter o controle de chaves| 0  |
+|o(a)|O software é uma aplicação web| 0  |
+| que| Mantém o controle de uso das chaves do IFPI CAMPUS ANGICAL de forma organizada e controlada.|0  |
+| diferente do| método tradicional de uso das chaves, onde não há organização nenhuma.|0  |
+| nosso produto| é uma ótima saída para poder ter organização no uso das chaves.|0  |

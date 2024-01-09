@@ -44,3 +44,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |Equipe de desenvolvimento| Estudantes do Ifpi Campus Angical| Desenvolver e Implementar o software.| 0  |
 |Equipe de Gestão de Projeto| Estudantes do Ifpi Campus Angical| Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.| 0  |
 |Cliente| Ifpi Campus Angical| Gerir o controle das chaves.| 0  |
+
+## 3.2 Principais necessidades da parte interessada
+| Necessidade| Prioridade| Interesses | Solução atual | Solução proposta |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|Organizar o controle das chaves| Alta| Manter o controle de uso das chaves.| Utilizando o software de controle das chaves| Exercer uma gerência mais eficiente no uso das chaves. |0  |

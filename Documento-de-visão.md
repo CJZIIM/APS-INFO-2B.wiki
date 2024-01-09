@@ -40,7 +40,3 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 #3 Descrições da parte interessada e do usuário
 ##3.1 Resumo da parte interessada
 | Nome | Descrição| Responsabilidade| 
-| ------------- | ------------- |
-|Equipe de desenvolvimento| Estudantes do 2 ano infoB| Desenvolver e Implementar o software.| 0  |
-|Equipe de Gestão de Projeto| Estudantes do 2 ano infoB| Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|0 |
-|Cliente| Instituto Federal do Piauí- Ifpi Campus Angical| Fornecer organização das chaves.|0 |

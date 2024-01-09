@@ -39,6 +39,10 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 # 3 Descrições da parte interessada e do usuárip
 ## 3.1 Resumo da parte interessada
-| Nome | Descrição| Responsabilidade | 
+| Para  | A direção do IFPI Campus Angical| 
 | ------------- | ------------- |
-|Equipe de desenvolvimento| Estudantes da sala de INFO2b| Desenvolver e Implementar o software.|0  |
+|Que| Necessitam de um sistema para ter o controle de chaves| 0  |
+|o(a)|O software é uma aplicação web| 0  |
+| que| Mantém o controle de uso das chaves do IFPI CAMPUS ANGICAL de forma organizada e controlada.|0  |
+| diferente do| método tradicional de uso das chaves, onde não há organização nenhuma.|0  |
+| nosso produto| é uma ótima saída para poder ter organização no uso das chaves.|0  |

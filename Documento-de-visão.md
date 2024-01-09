@@ -50,3 +50,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |Organizar o controle das chaves| Alta| Manter o controle de uso das chaves.| Utilizando o software de controle das chaves| Exercer uma gerência mais eficiente no uso das chaves. |0  |
 |Notificar o coordenador quando uma pessoa notificar a autorização do uso da chave| Alta| Manter o controle de uso das chaves.| Utilizando o software de controle das chaves| Exercer uma gerência mais eficiente no uso das chaves. |0  |
+
+# 4 Visão geral do produto
+## 4.1 Perspectiva do Produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar o uso da chaves dos laboratórios, existente na instituição. O coordenador vai analisar a solicitação de uma chave e vai negar ou autorizar o uso. Além disso, vai poder, também, verificar o histórico de solicitações da chaves e quais delas estão em uso ou disponíveis. 

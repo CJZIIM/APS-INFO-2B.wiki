@@ -39,4 +39,6 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 # 3 Descrições da parte interessada e do usuárip
 ## 3.1 Resumo da parte interessada
-
+| Nome | Descrição| Responsabilidade | 
+| ------------- | ------------- |
+|Equipe de desenvolvimento| Estudantes da sala de INFO2b| Desenvolver e Implementar o software.|0  |

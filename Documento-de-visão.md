@@ -22,3 +22,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | Uma boa solução seria | Ter um software que organize o uso das chaves.|0  |
 
 ## 2.3 Instrução de posição do produto
+| O problema seria  | A falta de controle da entrega das chaves| 
+| ------------- | ------------- |
+|O que afeta| A diretoria, professores, alunos e os servidores em geral| 0  |
+|Cujo impacto é  |Não saber onde as chaves estão e, consequentemente, atrapalhar as aulas| 0  |
+| Uma boa solução seria | Ter um software que organize o uso das chaves.|0  |
